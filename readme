@@ -1,0 +1,44 @@
+# Stack in C++
+
+A menu-driven stack built with a linked list and templates. It works with integers or strings.
+
+## Files
+
+| File | Contents |
+|---|---|
+| `main.h` | Includes and function declarations for the program |
+| `main.cpp` | Input handling and menu |
+| `stack.h` | `Stack` class declaration |
+| `stack.cpp` | Constructor and destructor |
+| `operations.cpp` | `push`, `pop`, `peek`, `peep` |
+
+## Build and run
+
+Requires a C++ compiler with C++17 support.
+
+```
+g++ -std=c++17 *.cpp -o stack
+./stack
+```
+
+On Windows, run `stack.exe`.
+
+## Usage
+
+First choose the type: `1` for integer, `2` for string. Then use the menu:
+
+| Option | Action |
+|---|---|
+| 1. Push | Add an element to the top |
+| 2. Pop | Remove the top element |
+| 3. Peep | Show all elements, top to bottom |
+| 4. Peek | Show the top element |
+| 5. Exit | Quit |
+
+Strings may contain spaces.
+
+## Notes
+
+- The stack type is chosen once per run.
+- Copying a `Stack` object is disabled.
+- To support another type, add its instantiation lines at the bottom of `stack.cpp` and `operations.cpp`, and add a menu choice in `main.cpp`. The type must work with `<<`, and needs a `readInput` overload.
